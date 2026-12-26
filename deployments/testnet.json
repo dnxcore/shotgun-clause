@@ -1,0 +1,162 @@
+{
+  "network": "testnet",
+  "deployedAt": "2026-12-26T17:03:06.702Z",
+  "contract": "CAQ34ALR4EUGCEB3DCNKDYXBSPPIJWYVNDL6SSCDL6PNFEFC2VYWCGKP",
+  "wasmHash": "456b0642cec02374f2e1a75fde4f227b927b6b0ed6f58736f5dd3f90fd4fda4b",
+  "shares": {
+    "code": "STUDIO",
+    "issuer": "GBVSGHB4GJOLLCWUH65JUJ4SQLDY2Y3YMX6HZKJDD4A6YNJT7TZTKZQ3",
+    "contract": "CBTJ4PXCY5GDDFSZZYBL75FWPMMAZOOB46VKG7VCFAW3STLFYTNOFRK6"
+  },
+  "cash": {
+    "code": "TESTUSD",
+    "issuer": "GBVSGHB4GJOLLCWUH65JUJ4SQLDY2Y3YMX6HZKJDD4A6YNJT7TZTKZQ3",
+    "contract": "CD4W25U7YHKTLK7VTGL64D5OGTCJCUHDE4OM7NJRVM7MDTCBZRDHC7HO"
+  },
+  "record": [
+    {
+      "title": "Sell: Asha names $1 a share and Ben sells",
+      "id": "126408361453136",
+      "founderA": "GDJAWLD3WS6YLHUVXBNS5ZMXIRW7S6FC3KILPQFMYV63Q5R6WJP4YEJH",
+      "founderB": "GDF6LU2P73FNF2GVI5JL74H453XF5W4QBCFOM2GWVFLS23AT4BBEXMCO",
+      "backer": null,
+      "steps": [
+        {
+          "what": "Asha proposes 500/500 and deposits 500 shares",
+          "hash": "4afdf8e80b34b3decbcb8013b03e95c0c881c9215838622b04976d876a83ce85"
+        },
+        {
+          "what": "Ben signs and deposits 500 shares",
+          "hash": "0a6db83d7ddfc1cf729f4af6427e0b7141211a618f9ff58265171036302185f1"
+        },
+        {
+          "what": "Asha names $1 a share and locks $500",
+          "hash": "e584b84167ce0b5a048ec172287fd991959ab6bf5bc3e0fabc8e7b7fab597acb"
+        },
+        {
+          "what": "Ben sells: 1,000 shares to Asha and $500 to Ben",
+          "hash": "917ac3eda10ff681dfe5e20a7946f00d98671ae0df4d3f05ed9ac60e57fc5601"
+        }
+      ],
+      "end": {
+        "status": 3,
+        "sharesA": "10000000000",
+        "sharesB": "0",
+        "cashA": "0",
+        "cashB": "5000000000"
+      }
+    },
+    {
+      "title": "Buy: 60/40, and another account backs Ben",
+      "id": "225389544251046",
+      "founderA": "GDBP3KEMXUPJ5HDRNXLQG3YD6EDVUZKURSGT3JUHM3KDO4S5KP6QPSPS",
+      "founderB": "GDK7ZUSV3WQBI3D2OVACOHEIPKKJU5XLEAUYE2SPCKAZBJKND4UFJDGF",
+      "backer": "GC3HMYBXJA2KIKNBAHERW5GBNA33UACNKQVZV3PLBI3PUIZT2JAZ5XTC",
+      "steps": [
+        {
+          "what": "Asha proposes 600/400 and deposits 600 shares",
+          "hash": "a7a87aab07082ba25007f38819c93a1e72406b717f2925a8ebbd796eaf2f5c4d"
+        },
+        {
+          "what": "Ben signs and deposits 400 shares",
+          "hash": "52d267005ea2b693f4db2a807085c0be0cb04b4bfbc72b064b336e3a69b6a792"
+        },
+        {
+          "what": "Asha names $2 a share and locks $800",
+          "hash": "739fb2d4682dd6940ec812ee14b369b39f8dca2d7ebe6dba57c61b05451ddeaa"
+        },
+        {
+          "what": "Chen puts up $1,000 towards Ben buying",
+          "hash": "2abbf2b331c9bf2bf32db432745c0533930d2365ee9a8844348e4a7fbd426189"
+        },
+        {
+          "what": "Ben buys with $200 of their own: 1,000 shares to Ben and $2,000 to Asha",
+          "hash": "33bee6c8acc18a79399b5e62c86e599463b7feed2f10b254f98d349a27bff0ac"
+        }
+      ],
+      "end": {
+        "status": 5,
+        "sharesA": "0",
+        "sharesB": "10000000000",
+        "cashA": "20000000000",
+        "cashB": "0"
+      }
+    },
+    {
+      "title": "Unwind: both agree to call it off before any price",
+      "id": "134263177299806",
+      "founderA": "GB7XN5HXPP6R6SLAOP43HIJA4FHXKW4UARP2JROK2OBD7KJQW6QNA25D",
+      "founderB": "GAJ6AXJYPEXGHI6PDFBWUVFHK5EYBTEUCNGCMRQX6NTF6TPJRSKPM5H4",
+      "backer": null,
+      "steps": [
+        {
+          "what": "Asha proposes 500/500",
+          "hash": "321365fad47a83ed716dd43bfde85c7b25b110622bad03f628bf068dc3facf15"
+        },
+        {
+          "what": "Ben signs",
+          "hash": "dd63eeda5adfb07473a3bf60298550c7060ae3eed68a3c5013b05c79435c4475"
+        },
+        {
+          "what": "Asha agrees to unwind",
+          "hash": "130839590ec8e1062e85d27b1e98939f611613fb4ace58f49822fdef50007685"
+        },
+        {
+          "what": "Ben agrees: each gets their own shares back",
+          "hash": "32b3abc959141da100547cf70aa419f88ec1d641690342a4bcc9f3da8c91e999"
+        }
+      ],
+      "end": {
+        "status": 7,
+        "sharesA": "5000000000",
+        "sharesB": "5000000000",
+        "cashA": "0",
+        "cashB": "0"
+      }
+    },
+    {
+      "title": "Silence: no answer counts as Sell, even with Ben unable to receive the money",
+      "id": "92912424410345",
+      "founderA": "GBLHXG2O555YTMF3U57TK3DGAO3CUJECKSK34AQ3QWGC73DRQLX5JWH5",
+      "founderB": "GBRCBJLIEQYYM4XAHU33VUEQUKRV6LCSLX44BMSG33566T3VP6WVKJNK",
+      "backer": null,
+      "steps": [
+        {
+          "what": "Asha proposes 500/500 with a 60-second window",
+          "hash": "2db1319e03c93e0b48ac16623dfb31a393f2a81aab7cd18e7dac8bbbdeb3fbd9"
+        },
+        {
+          "what": "Ben signs",
+          "hash": "042fad9918f4425a33150eff4eb86acfcb9ecf185533457c74dd32e477513275"
+        },
+        {
+          "what": "Asha names $1 a share and locks $500",
+          "hash": "ef48792d931dd40b3f43bd5fe0b1d160a6dcba5d3aa3cdaf2409247aa65d14fa"
+        },
+        {
+          "what": "Ben removes their cash trustline to block the payment",
+          "hash": "37bdb47f574e3ec193532aa46e040382270a766d88380d1bd1eb3e438c01c83b"
+        },
+        {
+          "what": "Asha submits it after the deadline: the shares move, the $500 is held for Ben",
+          "hash": "7463d66324df371b896d75ed9c512bca946ff89ee9aa08a0fb808de017f270d3"
+        },
+        {
+          "what": "Ben adds the trustline back",
+          "hash": "0be651b5a5781bbb489204fc17bfb01653703a9d524775f0ef92c5fbd91917e5"
+        },
+        {
+          "what": "Ben collects the $500",
+          "hash": "4c16c45f122ab2a683675935fe703db59a8276808c0c38fafac869f119ad5378"
+        }
+      ],
+      "end": {
+        "status": 4,
+        "sharesA": "10000000000",
+        "sharesB": "0",
+        "cashA": "0",
+        "cashB": "5000000000"
+      }
+    }
+  ]
+}
