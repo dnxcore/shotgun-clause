@@ -1,6 +1,6 @@
 # Shotgun Clause
 
-<!-- DEMO_VIDEO -->
+https://github.com/user-attachments/assets/103cd6e1-a23c-4830-a9c0-befaa077cc59
 
 **Two founders can no longer work together. One names a price per share. The other must sell at
 that price, or buy at it. Shares and money move in the same transaction.**
